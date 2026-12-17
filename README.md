@@ -15,6 +15,8 @@ I ship LLMs to production, with real users and real bills: which model to use, w
 - **Agents and context**: context engineering, agent harnesses, tool calling, RAG, embeddings, OCR and document ingestion.
 - **Evaluation**: gold sets, LLM-as-judge, regression gates, tracing and before × after measurement in production.
 
+<img src="./profile-3d-contrib/profile-indigo.svg" width="100%" alt="3D contribution calendar" />
+
 ## Public projects
 
 | Project | What it is |
@@ -27,7 +29,3 @@ I ship LLMs to production, with real users and real bills: which model to use, w
 ## Toolbelt
 
 Python · TypeScript · PHP/Laravel · React · PostgreSQL · MySQL · Redis · Docker · GCP · LiteLLM · Sentry
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/G59-Toneli/G59-Toneli/output/snake.svg" width="100%" alt="Contribution snake" />

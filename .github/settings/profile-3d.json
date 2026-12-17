@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-indigo.svg",
+  "backgroundColor": "#110d2b",
+  "foregroundColor": "#c9c3ef",
+  "strongColor": "#d8ccff",
+  "weakColor": "#8a86b0",
+  "radarColor": "#8b7cf6",
+  "growingAnimation": true,
+  "contribColors": ["#1c1740", "#3b2a8a", "#5b3fd9", "#7c6cf6", "#9aa8ff"]
+}
