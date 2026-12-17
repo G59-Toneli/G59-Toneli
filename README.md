@@ -27,8 +27,8 @@ I ship LLMs to production, with real users and real bills: which model to use, w
 Every provider below runs inside Tess AI, behind the same router.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/providers-dark.svg" />
-  <img src="./assets/providers-light.svg" width="100%" alt="OpenAI, Claude, Gemini, DeepSeek, Qwen, Kimi, Llama, Mistral, Grok, Nemotron, Ollama, Sakana, MiniMax, GLM, Cohere, Perplexity, Nova, Phi, Gemma, Liquid, Together, Groq, OpenRouter, FLUX, Ideogram, Recraft, Midjourney, Kling, Runway, Hailuo, Seedream, ElevenLabs, Suno, Stability" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/providers-marquee-dark.svg" />
+  <img src="./assets/providers-marquee-light.svg" width="100%" alt="OpenAI, Claude, Gemini, DeepSeek, Qwen, Kimi, Llama, Mistral, Grok, Nemotron, Ollama, Sakana, MiniMax, GLM, Cohere, Perplexity, Nova, Phi, Gemma, Liquid, Together, Groq, OpenRouter, FLUX, Ideogram, Recraft, Midjourney, Kling, Runway, Hailuo, Seedream, ElevenLabs, Suno, Stability" />
 </picture>
 
 <img src="./assets/space-shooter.gif" width="100%" alt="Space shooter playing my contribution graph" />
