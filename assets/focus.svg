@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" fill="none">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1442"/>
+      <stop offset="1" stop-color="#0f1030"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <style>
+      .c{animation:up .9s ease-out both}
+      .c2{animation-delay:.15s}.c3{animation-delay:.3s}.c4{animation-delay:.45s}
+      @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      .shine{animation:shine 5s ease-in-out infinite}
+      @keyframes shine{0%,100%{stroke-opacity:.35}50%{stroke-opacity:.9}}
+      .t{font-family:'Segoe UI',Inter,system-ui,-apple-system,sans-serif}
+      .h{fill:#ede9fe;font-size:22px;font-weight:700}
+      .k{fill:#a78bfa;font-size:12px;letter-spacing:2.5px;font-family:'JetBrains Mono','Fira Code',ui-monospace,monospace}
+      .i{fill:#c7d2fe;font-size:15.5px}
+      .dot{fill:#818cf8}
+    </style>
+  </defs>
+
+  <!-- card 1 -->
+  <g class="c">
+    <rect x="1" y="1" width="588" height="203" rx="18" fill="url(#card)"/>
+    <rect class="shine" x="1" y="1" width="588" height="203" rx="18" stroke="url(#edge)" stroke-width="1.5"/>
+    <rect x="28" y="30" width="44" height="4" rx="2" fill="url(#bar)"/>
+    <g class="t">
+      <text x="28" y="60" class="k">01 / ROUTING</text>
+      <text x="28" y="90" class="h">Model orchestration</text>
+      <circle cx="34" cy="121" r="3" class="dot"/><text x="46" y="126" class="i">LLM routing by task difficulty and domain</text>
+      <circle cx="34" cy="149" r="3" class="dot"/><text x="46" y="154" class="i">Cost × quality × latency trade-offs</text>
+      <circle cx="34" cy="177" r="3" class="dot"/><text x="46" y="182" class="i">Fallbacks, model policies, multi-provider</text>
+    </g>
+  </g>
+
+  <!-- card 2 -->
+  <g class="c c2">
+    <rect x="611" y="1" width="588" height="203" rx="18" fill="url(#card)"/>
+    <rect class="shine" x="611" y="1" width="588" height="203" rx="18" stroke="url(#edge)" stroke-width="1.5" style="animation-delay:-1.2s"/>
+    <rect x="638" y="30" width="44" height="4" rx="2" fill="url(#bar)"/>
+    <g class="t">
+      <text x="638" y="60" class="k">02 / EFFICIENCY</text>
+      <text x="638" y="90" class="h">Inference efficiency</text>
+      <circle cx="644" cy="121" r="3" class="dot"/><text x="656" y="126" class="i">Prompt caching and append-only context</text>
+      <circle cx="644" cy="149" r="3" class="dot"/><text x="656" y="154" class="i">Model-switch cost with real cache data</text>
+      <circle cx="644" cy="177" r="3" class="dot"/><text x="656" y="182" class="i">Token budgets, rate limits and bursting</text>
+    </g>
+  </g>
+
+  <!-- card 3 -->
+  <g class="c c3">
+    <rect x="1" y="226" width="588" height="203" rx="18" fill="url(#card)"/>
+    <rect class="shine" x="1" y="226" width="588" height="203" rx="18" stroke="url(#edge)" stroke-width="1.5" style="animation-delay:-2.4s"/>
+    <rect x="28" y="255" width="44" height="4" rx="2" fill="url(#bar)"/>
+    <g class="t">
+      <text x="28" y="285" class="k">03 / AGENTS</text>
+      <text x="28" y="315" class="h">Agents and context</text>
+      <circle cx="34" cy="346" r="3" class="dot"/><text x="46" y="351" class="i">Context engineering and agent harnesses</text>
+      <circle cx="34" cy="374" r="3" class="dot"/><text x="46" y="379" class="i">Tool calling and agentic file navigation</text>
+      <circle cx="34" cy="402" r="3" class="dot"/><text x="46" y="407" class="i">RAG, embeddings, OCR, document ingestion</text>
+    </g>
+  </g>
+
+  <!-- card 4 -->
+  <g class="c c4">
+    <rect x="611" y="226" width="588" height="203" rx="18" fill="url(#card)"/>
+    <rect class="shine" x="611" y="226" width="588" height="203" rx="18" stroke="url(#edge)" stroke-width="1.5" style="animation-delay:-3.6s"/>
+    <rect x="638" y="255" width="44" height="4" rx="2" fill="url(#bar)"/>
+    <g class="t">
+      <text x="638" y="285" class="k">04 / EVALS</text>
+      <text x="638" y="315" class="h">Evaluation and observability</text>
+      <circle cx="644" cy="346" r="3" class="dot"/><text x="656" y="351" class="i">Gold sets and evals without false greens</text>
+      <circle cx="644" cy="374" r="3" class="dot"/><text x="656" y="379" class="i">LLM-as-judge and regression gates</text>
+      <circle cx="644" cy="402" r="3" class="dot"/><text x="656" y="407" class="i">Tracing, KPIs, before × after in production</text>
+    </g>
+  </g>
+</svg>
