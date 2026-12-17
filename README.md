@@ -20,7 +20,7 @@ I ship LLMs to production, with real users and real bills: which model to use, w
 
 ## Core skills
 
-`Context engineering` `RAG` `Agents` `Tool calling` `MCP` `Evals` `LLM-as-judge` `Gold sets` `LLM routing` `Inference optimization` `KV cache` `Prompt caching` `Embeddings` `Vector search` `OCR & document ingestion` `Structured outputs` `Observability` `Cost & latency engineering`
+`Context engineering` `RAG` `Agents` `Tool calling` `MCP` `Evals` `LLM-as-judge` `Gold sets` `LLM routing` `Inference optimization` `KV cache` `Prompt caching` `Embeddings` `Vector search` `OCR & document ingestion` `Structured outputs` `Observability` `Cost & latency engineering`
 
 ## Models I ship in production
 
