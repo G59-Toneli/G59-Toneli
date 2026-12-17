@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Gustavo%20Toneli&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20AI%20Engineer%20%40%20Tess%20AI&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Gustavo%20Toneli&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%40%20Tess%20AI&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Construo+o+roteador+de+modelos+da+Tess+AI+%F0%9F%A7%AD;LLM+routing+%C2%B7+prompt+caching+%C2%B7+evals+%C2%B7+RAG;Impacto+primeiro%3A+custo%2C+lat%C3%AAncia+e+acerto+medidos;Laravel+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+Rust" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=AI+Engineer;LLMs+em+produ%C3%A7%C3%A3o%2C+n%C3%A3o+em+demo;Custo%2C+lat%C3%AAncia+e+qualidade+medidos;Agentes+%C2%B7+RAG+%C2%B7+Evals+%C2%B7+Routing" alt="Typing SVG" />
 
 <p>
   <a href="https://www.linkedin.com/in/gustavo-toneli-de-oliveira-b46756228"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:gustavo.toneli@outlook.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://tess.im"><img src="https://img.shields.io/badge/Tess%20AI-8957e5?style=for-the-badge&logo=openai&logoColor=white" /></a>
+  <a href="https://tess.im"><img src="https://img.shields.io/badge/Tess%20AI-8957e5?style=for-the-badge&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=G59-Toneli&style=for-the-badge&color=1f6feb&label=VISITAS" />
 </p>
 
@@ -17,56 +17,44 @@
 
 ## 🧠 Quem sou
 
-Engenheiro de software na **[Tess AI](https://tess.im)**, plataforma brasileira de IA generativa com dezenas de modelos num lugar só.
-Trabalho na camada que decide **qual modelo responde cada mensagem**, quanto isso custa e quão rápido chega ao usuário.
+**AI Engineer** na **[Tess AI](https://tess.im)**, plataforma de IA generativa com dezenas de modelos num lugar só.
 
-Meu jeito de trabalhar cabe em duas perguntas: **isso move o produto?** e **consigo provar com número?**
+Coloco LLMs pra rodar em produção, com usuário real e conta real: qual modelo usar, quanto custa, quão rápido responde e como provar que ficou melhor.
 
-```ts
-const toneli = {
-  role: "Software Engineer · AI Engineer",
-  company: "Tess AI",
-  focus: ["LLM routing", "prompt caching", "evals & gold sets", "RAG", "latência de upload"],
-  stack: ["Laravel/PHP", "Python", "TypeScript/React", "MySQL", "Postgres", "LiteLLM", "Docker"],
-  mindset: "impacto medido > card fechado",
-  goal: "arquiteto de software e engenheiro de IA",
-};
-```
+Minha regra: **impacto medido > card fechado.**
 
 ---
 
-## 🚀 O que estou construindo agora
+## 🎯 O que eu domino
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 Tess Router
-Roteador **Auto** que escolhe o modelo por mensagem.
+### 🧭 Orquestração de modelos
+- Roteamento de LLM por dificuldade e domínio da tarefa
+- Trade-off custo × qualidade × latência
+- Fallbacks, políticas de modelo e multi-provider
+- Classificadores leves decidindo antes do modelo grande
 
-- Classificador (Jev) define **dificuldade × domínio** da tarefa
-- Matriz **modo × domínio × faixa** (Economia, Equilíbrio, Inteligência)
-- **Custo de troca** com cache real: só troca de modelo se compensar
-- **Router personalizado**: o usuário monta o próprio, com o retorno estimado
-- Rotação de modelos por célula, pesada pelos **votos** dos usuários
-- Gold set + aba **Eval** no admin a cada versão do classificador
-- Chip no chat mostra **qual modelo respondeu e por quê**
+### 💸 Eficiência de inferência
+- Prompt caching e contexto append-only
+- Custo de troca de modelo com cache real
+- Orçamento de tokens, rate limit e rajada
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ Upload de anexos mais rápido
-Do clipe ao "pode perguntar" no menor tempo.
+### 🤖 Agentes e contexto
+- Context engineering e harness de agentes
+- Tool calling e navegação de arquivos por agente
+- RAG, embeddings, OCR e ingestão de documentos
 
-- Medição por etapa do upload em produção (spans por estágio)
-- OCR de PDF em **pipeline e em paralelo** no Google Vision
-- Embedding em rajada dentro do orçamento de tokens/min
-- Envio liberado assim que o anexo fica pronto (sem espera fixa)
-- Upload assíncrono: responde antes do fim do processamento
-
-### 📂 Agentic File Navigation
-- Contexto **append-only** pra prompt cache valer no Agent Mode
-- Observabilidade de cache hit, custo e créditos antes × depois
+### 🧪 Avaliação e observabilidade
+- Gold sets e evals sem falso verde
+- LLM-as-judge e gates de regressão
+- Tracing, KPIs e medição antes × depois em produção
+- Feedback do usuário entrando no sistema
 
 </td>
 </tr>
@@ -74,13 +62,13 @@ Do clipe ao "pode perguntar" no menor tempo.
 
 ---
 
-## 📊 Na Tess, em números
+## 📊 Na Tess AI
 
 <div align="center">
 
-| 🔀 PRs mergeados | 📅 Desde | 🗂️ Cards entregues | 🏗️ Repo principal |
-| :---: | :---: | :---: | :---: |
-| **200+** | out/2026 | **100+** | `tess-mono-repo` (monorepo) |
+| 🔀 PRs mergeados | 📅 Desde | 🎯 Foco |
+| :---: | :---: | :---: |
+| **200+** | out/2026 | Roteamento de modelos · Agentes · Ingestão de arquivos |
 
 </div>
 
@@ -88,27 +76,9 @@ Do clipe ao "pode perguntar" no menor tempo.
 
 ---
 
-## 🛠️ Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,ts,react,nextjs,nodejs,rust&perline=9" /><br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,gcp,aws,githubactions,linux,vscode&perline=9" />
-
-</div>
-
-| Área | O que uso |
-| --- | --- |
-| 🤖 IA / LLM | Roteamento de modelos, LiteLLM, Claude, GPT, Gemini, prompt caching, RAG, embeddings, OCR, evals com gold set, LLM-as-judge |
-| ⚙️ Backend | Laravel/PHP, Python (FastAPI), Node.js, filas e jobs, feature toggles |
-| 🎨 Frontend | React, TypeScript, Next.js, Tailwind |
-| 🗄️ Dados | MySQL, PostgreSQL, Redis, pgvector |
-| 🔭 Observabilidade | Sentry, OpenTelemetry, PostHog, dashboards de KPI |
-| 🧰 Workflow | Docker, GitHub Actions, Linear, Claude Code com skills próprias |
-
----
-
 ## 🧪 Projetos públicos
+
+Skills e ferramentas de engenharia de IA que uso no dia a dia:
 
 <div align="center">
 
@@ -116,8 +86,18 @@ Do clipe ao "pode perguntar" no menor tempo.
 <a href="https://github.com/G59-Toneli/dataset-eval-skill"><img src="https://github-readme-stats.vercel.app/api/pin/?username=G59-Toneli&repo=dataset-eval-skill&theme=tokyonight&hide_border=true" /></a>
 <a href="https://github.com/G59-Toneli/rag-engineering-skill"><img src="https://github-readme-stats.vercel.app/api/pin/?username=G59-Toneli&repo=rag-engineering-skill&theme=tokyonight&hide_border=true" /></a>
 <a href="https://github.com/G59-Toneli/loop-test-skill"><img src="https://github-readme-stats.vercel.app/api/pin/?username=G59-Toneli&repo=loop-test-skill&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/G59-Toneli/tasks"><img src="https://github-readme-stats.vercel.app/api/pin/?username=G59-Toneli&repo=tasks&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/G59-Toneli/GIToneli"><img src="https://github-readme-stats.vercel.app/api/pin/?username=G59-Toneli&repo=GIToneli&theme=tokyonight&hide_border=true" /></a>
+
+</div>
+
+---
+
+## 🧰 Toolbelt
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,ts,php,react,postgres,redis,docker,gcp,githubactions&perline=9" />
+
+<sub>Linguagem é ferramenta. O que importa é o sistema funcionando em produção.</sub>
 
 </div>
 
@@ -128,9 +108,7 @@ Do clipe ao "pode perguntar" no menor tempo.
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=G59-Toneli&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=G59-Toneli&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<img src="https://streak-stats.demolab.com?user=G59-Toneli&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=G59-Toneli&theme=tokyonight&hide_border=true" height="165" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=G59-Toneli&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
