@@ -18,10 +18,7 @@ I ship LLMs to production, with real users and real bills: which model to use, w
 - **Agents and context**: context engineering, agent harnesses, tool calling, RAG, embeddings, OCR and document ingestion.
 - **Evaluation**: gold sets, LLM-as-judge, regression gates, tracing and before × after measurement in production.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-dark.svg" />
-  <img src="./profile-3d-contrib/profile-light.svg" width="100%" alt="3D contribution calendar" />
-</picture>
+<img src="./assets/space-shooter.gif" width="100%" alt="Space shooter playing my contribution graph" />
 
 ## Public projects
 
