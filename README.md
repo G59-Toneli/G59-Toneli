@@ -18,6 +18,19 @@ I ship LLMs to production, with real users and real bills: which model to use, w
 - **Agents and context**: context engineering, agent harnesses, tool calling, RAG, embeddings, OCR and document ingestion.
 - **Evaluation**: gold sets, LLM-as-judge, regression gates, tracing and before × after measurement in production.
 
+## Core skills
+
+`Context engineering` `RAG` `Agents` `Tool calling` `MCP` `Evals` `LLM-as-judge` `Gold sets` `LLM routing` `Inference optimization` `KV cache` `Prompt caching` `Embeddings` `Vector search` `OCR & document ingestion` `Structured outputs` `Observability` `Cost & latency engineering`
+
+## Models I ship in production
+
+Every provider below runs inside Tess AI, behind the same router.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/providers-dark.svg" />
+  <img src="./assets/providers-light.svg" width="100%" alt="OpenAI, Claude, Gemini, DeepSeek, Qwen, Kimi, Llama, Mistral, Grok, Nemotron, Ollama, Sakana, MiniMax, GLM, Cohere, Perplexity, Nova, Phi, Gemma, Liquid, Together, Groq, OpenRouter, FLUX, Ideogram, Recraft, Midjourney, Kling, Runway, Hailuo, Seedream, ElevenLabs, Suno, Stability" />
+</picture>
+
 <img src="./assets/space-shooter.gif" width="100%" alt="Space shooter playing my contribution graph" />
 
 ## Public projects
