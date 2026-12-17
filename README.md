@@ -10,12 +10,10 @@ I ship LLMs to production, with real users and real bills: which model to use, w
 
 ## What I work on
 
-| | |
-| --- | --- |
-| **Model orchestration** | LLM routing by task difficulty and domain, cost × quality × latency trade-offs, fallbacks and multi-provider policies |
-| **Inference efficiency** | Prompt caching, append-only context, model-switch cost, token budgets and rate limits |
-| **Agents and context** | Context engineering, agent harnesses, tool calling, RAG, embeddings, OCR and document ingestion |
-| **Evaluation** | Gold sets, LLM-as-judge, regression gates, tracing and before × after measurement in production |
+- **Model orchestration**: LLM routing by task difficulty and domain, cost × quality × latency trade-offs, fallbacks and multi-provider policies.
+- **Inference efficiency**: prompt caching, append-only context, model-switch cost, token budgets and rate limits.
+- **Agents and context**: context engineering, agent harnesses, tool calling, RAG, embeddings, OCR and document ingestion.
+- **Evaluation**: gold sets, LLM-as-judge, regression gates, tracing and before × after measurement in production.
 
 ## Public projects
 
