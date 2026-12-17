@@ -1,4 +1,7 @@
-<img src="./assets/header.svg" width="100%" alt="Gustavo Toneli · AI Engineer at Tess AI" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <img src="./assets/header-light.svg" width="100%" alt="Gustavo Toneli · AI Engineer at Tess AI" />
+</picture>
 
 [LinkedIn](https://www.linkedin.com/in/gustavo-toneli-de-oliveira-b46756228) · [Email](mailto:gustavo.toneli@outlook.com) · [Tess AI](https://tess.im)
 
@@ -15,7 +18,10 @@ I ship LLMs to production, with real users and real bills: which model to use, w
 - **Agents and context**: context engineering, agent harnesses, tool calling, RAG, embeddings, OCR and document ingestion.
 - **Evaluation**: gold sets, LLM-as-judge, regression gates, tracing and before × after measurement in production.
 
-<img src="./profile-3d-contrib/profile-indigo.svg" width="100%" alt="3D contribution calendar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-dark.svg" />
+  <img src="./profile-3d-contrib/profile-light.svg" width="100%" alt="3D contribution calendar" />
+</picture>
 
 ## Public projects
 
